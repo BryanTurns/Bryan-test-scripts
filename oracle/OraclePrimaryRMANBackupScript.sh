@@ -45,12 +45,14 @@ while getopts ":h" option; do
     esac
 done
 sldfjksdjf
+skjd
 # Check input
 if [ $# -ne 1 ]; then
     echo "$usage"
     echo "$example"
     exit 1
 fi
+slkdfjkdsljf
 
 # Check if stdin is connected to a terminal.
 if [ -t 0 ]; then
