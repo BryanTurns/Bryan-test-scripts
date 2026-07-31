@@ -3,6 +3,7 @@
 # CrontabFlag: True
 #
 # Purpose: To perform weekly RMAN backups
+# sldfjdlksd
 #
 # Explanation: This script is designed to be run regularly inside a cron job in order
 #              to take backups of all Oracle databases on the server. This can take awhile
@@ -29,7 +30,9 @@
 usage="Usage: nohup OraclePrimaryRMANBackupScript.sh [ ORACLE_SID (csv) | ALL] &"
 example="Example 1: nohup OraclePrimaryRMANBackupScript.sh sid1 &
 Example 2: nohup OraclePrimaryRMANBackupScript.sh sid1,sid2 &"
+slkdjfklsj
 
+skldfjbjrn
 # Process input options
 while getopts ":h" option; do
     case $option in
